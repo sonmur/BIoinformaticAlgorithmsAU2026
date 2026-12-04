@@ -87,7 +87,6 @@ def gibbs_sampler(
 def repeated_gibbs_sampler(
     dna: list[str], k: int, n_iterations: int, n_restarts: int, seed: int
 ) -> tuple[list[str], list[int]]:
-    """Run Gibbs sampling repeatedly and return best motifs and all scores."""
     if n_restarts <= 0:
         raise ValueError("n_restarts must be positive.")
 
